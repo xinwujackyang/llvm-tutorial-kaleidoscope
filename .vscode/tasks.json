@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build chapter3",
+      "type": "shell",
+      "command": "LLVM=$(brew --prefix llvm); $LLVM/bin/clang++ -g -O0 toy.cpp $($LLVM/bin/llvm-config --cxxflags --ldflags --system-libs --libs core) -o toy",
+      "options": { "cwd": "${workspaceFolder}/Chapter3" },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

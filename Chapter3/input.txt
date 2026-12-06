@@ -1,0 +1,3 @@
+extern foo2(a);
+def foo2(b) b;
+foo2(1);

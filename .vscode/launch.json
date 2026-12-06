@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug toy (Chapter3)",
+      "program": "${workspaceFolder}/Chapter3/toy",
+      "cwd": "${workspaceFolder}/Chapter3",
+      "stdio": ["${workspaceFolder}/Chapter3/input.txt", null, null],
+      "preLaunchTask": "build chapter3"
+    }
+  ]
+}

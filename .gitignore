@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Build outputs
+Chapter*/toy
+*.dSYM/
+*.o
+build/
